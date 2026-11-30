@@ -1,9 +1,9 @@
 {
  "params": {
   "open_range": 0.26,
-  "push_fold_bb": 4.0,
+  "push_fold_bb": 6.0,
   "push_range_short": 0.3,
-  "value_raise_eq": 0.6,
+  "value_raise_eq": 0.56,
   "call_margin": 0.05,
   "bluff_freq": 0.06,
   "iters": 250
@@ -316,6 +316,13 @@
    "roi": 1.318,
    "itm": 0.675,
    "victoires": 0.5
+  },
+  {
+   "date": "2026-11-30",
+   "tournois": 40,
+   "roi": 1.062,
+   "itm": 0.575,
+   "victoires": 0.475
   }
  ]
 }
