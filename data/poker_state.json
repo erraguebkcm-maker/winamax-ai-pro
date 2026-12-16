@@ -421,6 +421,13 @@
    "roi": 0.98,
    "itm": 0.6,
    "victoires": 0.4
+  },
+  {
+   "date": "2026-12-16",
+   "tournois": 40,
+   "roi": 0.98,
+   "itm": 0.6,
+   "victoires": 0.4
   }
  ]
 }
