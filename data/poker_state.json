@@ -3,19 +3,12 @@
   "open_range": 0.22,
   "push_fold_bb": 6.0,
   "push_range_short": 0.3,
-  "value_raise_eq": 0.6,
+  "value_raise_eq": 0.56,
   "call_margin": 0.05,
   "bluff_freq": 0.06,
   "iters": 250
  },
  "days": [
-  {
-   "date": "2026-10-20",
-   "tournois": 40,
-   "roi": 0.83,
-   "itm": 0.55,
-   "victoires": 0.375
-  },
   {
    "date": "2026-10-21",
    "tournois": 40,
@@ -428,6 +421,13 @@
    "roi": 0.957,
    "itm": 0.525,
    "victoires": 0.475
+  },
+  {
+   "date": "2026-12-21",
+   "tournois": 40,
+   "roi": 1.032,
+   "itm": 0.625,
+   "victoires": 0.4
   }
  ]
 }
